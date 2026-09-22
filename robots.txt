@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qzfwl.cn/sitemap.xml
